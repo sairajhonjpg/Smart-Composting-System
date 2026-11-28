@@ -5,15 +5,17 @@ PRN :2126UMEM1012
 Department : FY Mechanical Engineering Project     
 Smart Composting System
 
-About the Project
+About the Project :-
 The Smart Composting System is a rotary drum composter designed to help manage kitchen waste such as vegetable peels and food scraps. A 20-litre plastic drum is mounted horizontally on a welded mild-steel stand. The drum rotates around a central steel axle and is operated using a hand crank.
 Turning the drum mixes and aerates the organic material. This helps distribute moisture, break up wet clumps and provide oxygen to the microorganisms involved in composting. The aim is to make the mixing process easier and cleaner than manually turning waste in an ordinary bucket or compost pile.
-Problem Statement
+
+
+Problem Statement :-
 Household kitchen waste is often disposed of with general garbage. Organic waste sent to landfills can decompose without enough oxygen, producing unpleasant odours and methane. Home composting can turn suitable organic waste into a useful soil conditioner, but manual mixing can be inconvenient.
 This project explores a rotating, covered drum as a practical way to mix and aerate organic waste.
 
 
-Objectives
+Objectives :-
 Explore a practical method for managing household organic waste.
 Design a compact rotary drum composter.
 Make mixing and aeration easier using a hand-operated crank.
@@ -21,7 +23,7 @@ Apply mechanical design, CAD modelling and fabrication skills.
 Understand the role of air, moisture and dry material in composting.
 
 
-Main Components
+Main Components :-
 
 Drum: A 20-litre plastic pail mounted horizontally to hold the composting material.
 Hatch and lid: An opening for loading waste and removing compost, with a lid to keep the drum covered during rotation.
@@ -38,7 +40,8 @@ Microorganisms use the organic matter, oxygen and moisture to break it down over
 The project describes turning the drum every 2--3 days as part of the composting routine. The actual time needed to produce finished compost depends on the waste mixture and operating conditions.
 
 
-Design and Fabrication
+Design and Fabrication :-
+
 The main assembly was modelled in SolidWorks before fabrication. The design work included the drum, lids, axle hub, crank, bearing blocks, stand and braces.
 The main fabrication and assembly stages were:
 Cutting mild-steel square tubes to the required lengths.
@@ -50,7 +53,7 @@ Installing the axle, drum and hand crank on the stand.
 
 
 
-Composting Guidelines
+Composting Guidelines :-
 Mix wet kitchen scraps with dry materials such as leaves or shredded paper.
 The project uses an approximate guideline of two parts dry "browns" to one part wet "greens" by volume.
 Maintain suitable moisture and provide air by turning the drum.
@@ -65,17 +68,18 @@ Introduction to manufacturing processes such as 3D printing and laser cutting.
 The project website also includes sections on 3D printing and laser cutting, along with project photographs, SolidWorks part views and an interactive 3D model.
 
 
-Repository Contents
+Repository Contents :-
 This repository contains the HTML project website and its related project material. The website presents the project concept, design, working principle, fabrication stages, photographs and manufacturing-process information.
 
 
 
-Future Work
+Future Work :-
 A composting trial can be carried out by loading the drum with a measured mixture of kitchen scraps and dry leaves, turning it on a regular schedule and recording observations such as moisture, odour and the time required for compost to mature.
 
 
 
-Project Team
+Project Team :-
+
 Sairaj Hon --- PRN: 2126UMEM1012
 Mayur Santosh Darekar --- PRN: 2126UMEM1024
 Pratik Bankar --- PRN: 2126UMEM1022
