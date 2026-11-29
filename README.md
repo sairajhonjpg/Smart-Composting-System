@@ -1,5 +1,12 @@
 # Smart-Composting-System
 
+## Working demonstration
+
+[Watch the drum composter in action (8-second MP4)](./working.mp4). The hand crank rotates the 20-litre drum to mix and aerate the contents.
+
+Footage: [Mayur Darekar’s original team video](https://github.com/mayurdarekar2228-alt/Smart-Composting-System/blob/main/working.mp4).
+
+
 Name : Sairaj Hon
 PRN :2126UMEM1012 
 Department : FY Mechanical Engineering Project     
